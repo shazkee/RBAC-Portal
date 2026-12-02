@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Admin Dashboard | RBAC Portal</title><link rel="stylesheet" href="style.css"></head>
+<body class="dashboard-body">
+<div class="app-shell">
+  <aside class="sidebar"><div class="sidebar-brand"><span class="brand-icon mini">✦</span><span>RBAC PORTAL</span></div><div class="side-label">WORKSPACE</div><nav><a class="nav-item active" href="admin.html"><span class="nav-icon">⌂</span>Overview</a><a class="nav-item " href="admin.html#users"><span class="nav-icon">♙</span>User Management</a><a class="nav-item " href="admin.html#reports"><span class="nav-icon">▤</span>Reports</a><a class="nav-item " href="admin.html#settings"><span class="nav-icon">⚙</span>Settings</a></nav>
+    <div class="sidebar-bottom"><div class="avatar" id="avatar">A</div><div class="side-user"><strong id="sideName">Account</strong><small>Admin</small></div><button class="logout-btn" id="logoutBtn" title="Log out">↗</button></div>
+  </aside>
+  <main class="main-area"><header class="topbar"><div><p class="eyebrow">ADMIN WORKSPACE</p><h1>Admin Dashboard</h1></div><div class="top-user"><span class="status-dot"></span><span id="topName">Account</span></div></header>
+    <section class="content"><div class="welcome"><div><h2 id="welcomeName">Welcome back 👋</h2><p>Manage users, monitor activity, and oversee the entire system.</p></div><div class="welcome-bubble">◆</div></div>
+      <h2 class="section-heading">Dashboard overview</h2><div class="stats"><article class="stat-card"><div class="stat-top"><span>Total Users</span><span class="stat-icon">♙</span></div><div class="stat-value">128</div><div class="stat-note">Across all roles</div></article><article class="stat-card"><div class="stat-top"><span>Active Sessions</span><span class="stat-icon">◉</span></div><div class="stat-value">24</div><div class="stat-note">Currently signed in</div></article><article class="stat-card"><div class="stat-top"><span>System Reports</span><span class="stat-icon">▤</span></div><div class="stat-value">16</div><div class="stat-note">Available summaries</div></article></div>
+      <h2 class="section-heading">Administration</h2>
+      <div class="panel"><h3>Administrator controls</h3>
+        <div class="info-row"><strong>User Management</strong><span>Manage accounts and roles</span></div><div class="info-row"><strong>System Reports</strong><span>View system summaries</span></div><div class="info-row"><strong>System Settings</strong><span>Administrator access</span></div>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="dashboard.js"></script></body></html>

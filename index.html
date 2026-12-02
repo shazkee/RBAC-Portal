@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RBAC Portal | Sign In</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="login-page">
+    <section class="login-card">
+      <div class="brand"><span class="brand-icon">✦</span><span>RBAC PORTAL</span></div>
+      <div class="heading"><h1>Welcome Back</h1><p>Sign in to access your dashboard</p></div>
+      <form id="loginForm" class="login-form">
+        <label for="username">Username</label>
+        <div class="input-wrap"><span class="input-icon">✉</span><input id="username" type="text" placeholder="Enter your username" autocomplete="username" required></div>
+        <label for="password">Password</label>
+        <div class="input-wrap"><span class="input-icon">▣</span><input id="password" type="password" placeholder="Enter your password" autocomplete="current-password" required><button type="button" class="show-password" id="togglePassword">◉</button></div>
+        <div class="form-options"><label class="remember"><input type="checkbox" id="remember"><span>Remember me</span></label><a href="#" id="forgotLink">Forgot password?</a></div>
+        <p id="loginError" class="error" role="alert"></p>
+        <button class="sign-in-btn" type="submit">↪ &nbsp;Sign In</button>
+      </form>
+      <div class="separator"><span></span><small>or continue with</small><span></span></div>
+      <div class="social-buttons"><button type="button" class="social-btn" id="googleBtn"><b class="google-g">G</b> Continue with Google</button><button type="button" class="social-btn" id="githubBtn"><b>◉</b> Continue with GitHub</button></div>
+      <p class="signup-text">Don't have an account? <a href="#" id="signupLink">Sign up now</a></p>
+      <p id="extraMessage" class="extra-message"></p>
+    </section>
+  </main>
+  <script src="auth.js"></script>
+</body></html>
